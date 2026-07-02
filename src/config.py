@@ -18,11 +18,18 @@ META_PATH = BASE_DIR / "models" / "translator_meta.pt"
 
 # 인코더와 디코더의 임베딩 차원입니다.
 # 문자를 정수로 바꾼 뒤, 이 정수를 벡터 공간으로 변환할 때 사용하는 크기입니다.
-EMBED_SIZE = 64
+# EMBED_SIZE = 64
+EMBED_SIZE = 128
 
 # RNN의 은닉 상태 차원입니다.
 # 값이 클수록 표현력이 커질 수 있지만 학습 시간이 증가할 수 있습니다.
 HIDDEN_SIZE = 128
+
+# transformer 설정값
+D_MODEL = 128
+HEADS = 4
+DEPTH = 2
+N_MLP = 4
 
 # 학습 반복 횟수입니다.
 # 강의교안의 MY_EPOCH 개념에 해당하며, 데이터 전체를 몇 번 반복 학습할지 결정합니다.
@@ -34,7 +41,8 @@ BATCH_SIZE = 16
 
 # 학습률입니다.
 # 옵티마이저가 가중치를 얼마나 크게 수정할지 결정합니다.
-LEARNING_RATE = 0.003
+# LEARNING_RATE = 0.003
+LEARNING_RATE = 0.001
 
 # 번역 결과를 생성할 때 최대 몇 글자까지 만들지 결정합니다.
 MAX_OUTPUT_LEN = 60

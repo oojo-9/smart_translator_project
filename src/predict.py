@@ -2,10 +2,22 @@
 
 import re
 import torch
+from torch.utils.data.datapipes.utils import decoder
 
-from src.config import MODEL_PATH, META_PATH, EMBED_SIZE, HIDDEN_SIZE,MAX_OUTPUT_LEN, SOS_TOKEN, EOS_TOKEN, DATA_PATH, UNK_TOKEN
+# from src.config import MODEL_PATH, META_PATH, EMBED_SIZE, HIDDEN_SIZE,MAX_OUTPUT_LEN, SOS_TOKEN, EOS_TOKEN, DATA_PATH, UNK_TOKEN
 from src.data_utils import normalize_text, encode_text
 from src.model import Seq2SeqTranslator
+
+from src.config import (
+    MODEL_PATH,
+    META_PATH,
+    MAX_OUTPUT_LEN,
+    SOS_TOKEN,
+    EOS_TOKEN,
+    DATA_PATH,
+    UNK_TOKEN
+)
+
 
 def detect_language(text: str) -> str:
     """입력 문장에 한글이 포함되어 있으면 ko, 그렇지 않으면 en으로 판단"""
@@ -38,7 +50,8 @@ def load_model():
     # 저장된 숫자 -> 문자로 표현하는 사전을 가져옴
     idx2char = meta["idx2char"]
     # 저장된 사전 크기에 맞춰 모델 객체 생성
-    model = Seq2SeqTranslator(len(char2idx), meta.get("embed_size", EMBED_SIZE),meta.get("hidden_size", HIDDEN_SIZE))
+    # model = Seq2SeqTranslator(len(char2idx), meta.get("embed_size", EMBED_SIZE),meta.get("hidden_size", HIDDEN_SIZE))
+    model = Seq2SeqTranslator(len(char2idx))
     # 학습된 가중치를 모델에 주입함
     model.load_state_dict(torch.load(MODEL_PATH, map_location="cpu"))
     # 추론에서는 dropout 이나 batchnorm 이 학습모드로 동작하지 않도록 평가모드로 전환함
@@ -98,38 +111,65 @@ def translate(text: str, model=None, char2idx=None, idx2char=None) -> str:
     source_idx = encode_text(source_text, char2idx, add_eos=True)
     # 모델 입력 형태 [배치, 시간] 에 맞추기 위해 배치 차원을 추가함
     source_tensor = torch.tensor(source_idx, dtype=torch.long).unsqueeze(0)
-    # 기울기 계산은 끔
+
     with torch.no_grad():
-        # 입력 문장을 인코더가 은닉 상태로 압축함
-        hidden = model.encoder(source_tensor)
-        # 디코더의 첫 입력은 sos 토큰
-        decoder_input = torch.tensor([[char2idx[SOS_TOKEN]]],dtype=torch.long)
-        # 생성된 문자를 저장할 리스트
+        decoder_input = torch.tensor([[char2idx[SOS_TOKEN]]], dtype=torch.long)
         result_chars = []
 
-        # 최대 출력 길이 만큼 한 글자씩 생성
         for _ in range(MAX_OUTPUT_LEN):
-            # 현재까지의 hidden 과 직전 글자를 바탕으로 다음 글자 점수를 계산함
-            logits, hidden = model.decoder(decoder_input, hidden)
-            # 가장 점수가 높은 문자 인덱스를 선택
+            logits = model(source_tensor, decoder_input)
             next_id = int(torch.argmax(logits[:,-1,:], dim=1).item())
-            # 선택된 인덱스를 문자로 변환함
             next_char = idx2char.get(next_id, UNK_TOKEN)
-            # EOS 가 나오면 문장 생성이 끝난 것으로 보고 반복을 중단
+
             if next_char == EOS_TOKEN:
                 break
 
-            # 특수토큰은 화면에 출력하지 않습니다.
-            if next_char not in {"<PAD>",SOS_TOKEN, UNK_TOKEN}:
+            if next_char not in {"<PAD>", SOS_TOKEN, UNK_TOKEN}:
                 result_chars.append(next_char)
-            # 다음 시점의 디코더 입력으로 방금 예측한 문자를 사용함
-            decoder_input = torch.tensor([[next_id]], dtype=torch.long)
+
+            next_tensor = torch.tensor([[next_id]], dtype=torch.long)
+            decoder_input = torch.cat((decoder_input, next_tensor), dim=1)
+
+    result = "".join(result_chars).strip()
+
+    if not result:
+        return "번역 결과를 생성하지 못했습니다. 학습 데이터를 늘리거나 epoch을 증가시켜주세요."
+
+    return result
+
+    #--------------------------------------------------------------
+    # 기울기 계산은 끔
+    # with torch.no_grad():
+    #     # 입력 문장을 인코더가 은닉 상태로 압축함
+    #     hidden = model.encoder(source_tensor)
+    #     # 디코더의 첫 입력은 sos 토큰
+    #     decoder_input = torch.tensor([[char2idx[SOS_TOKEN]]],dtype=torch.long)
+    #     # 생성된 문자를 저장할 리스트
+    #     result_chars = []
+    #
+    #     # 최대 출력 길이 만큼 한 글자씩 생성
+    #     for _ in range(MAX_OUTPUT_LEN):
+    #         # 현재까지의 hidden 과 직전 글자를 바탕으로 다음 글자 점수를 계산함
+    #         logits, hidden = model.decoder(decoder_input, hidden)
+    #         # 가장 점수가 높은 문자 인덱스를 선택
+    #         next_id = int(torch.argmax(logits[:,-1,:], dim=1).item())
+    #         # 선택된 인덱스를 문자로 변환함
+    #         next_char = idx2char.get(next_id, UNK_TOKEN)
+    #         # EOS 가 나오면 문장 생성이 끝난 것으로 보고 반복을 중단
+    #         if next_char == EOS_TOKEN:
+    #             break
+    #
+    #         # 특수토큰은 화면에 출력하지 않습니다.
+    #         if next_char not in {"<PAD>",SOS_TOKEN, UNK_TOKEN}:
+    #             result_chars.append(next_char)
+    #         # 다음 시점의 디코더 입력으로 방금 예측한 문자를 사용함
+    #         decoder_input = torch.tensor([[next_id]], dtype=torch.long)
     # with ----------------------------------------------------------------------
     # 생성된 문자들을 하나의 문자열로 합침
-    return "".join(result_chars).strip()
-
-    # 모델이 아무 문자도 생성하지 못하는 경우 안내 문구를 반환
-    if not result:
-        return "번역 결과를 생성하지 못했습니다. 학습 데이터를 늘리거나 epoch 를 증가시켜주세요."
-    # 최종 번역 결과를 반환
-    return result
+    # return "".join(result_chars).strip()
+    #
+    # # 모델이 아무 문자도 생성하지 못하는 경우 안내 문구를 반환
+    # if not result:
+    #     return "번역 결과를 생성하지 못했습니다. 학습 데이터를 늘리거나 epoch 를 증가시켜주세요."
+    # # 최종 번역 결과를 반환
+    # return result

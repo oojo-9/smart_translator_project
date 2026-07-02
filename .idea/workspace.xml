@@ -5,23 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2764fdac-5595-4e39-8849-b0ce3443bf96" name="변경" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/smart_translator_project.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/streamlit_app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/translation_pairs.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/data_utils.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/model.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/predict.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/실습문제.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/model.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/model.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/predict.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/predict.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/train.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/train.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,67 +31,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "oojo-9"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/oojo-9/smart_translator_project.git",
+    "accountId": "ff0ba2c2-14e7-43cf-aba6-cd97520856b3"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.5001398281729847" />
-      <entry key="MS500" value="4.765129425581612" />
-      <entry key="S2" value="5.647366284992636" />
-      <entry key="S5" value="5.911882220316756" />
-      <entry key="S10" value="6.976932609321179" />
-      <entry key="S30" value="15.139830133575707" />
-      <entry key="S60" value="27.947859517742014" />
-      <entry key="M2" value="47.181608392613896" />
-      <entry key="M5" value="79.80486298846694" />
-      <entry key="M10" value="119.06403966641993" />
-      <entry key="M15" value="153.1302653876482" />
-      <entry key="M30" value="240.85175420656728" />
-      <entry key="H1" value="371.51032667592534" />
-      <entry key="H2" value="517.9485250800454" />
-      <entry key="H4" value="639.2715649453841" />
-      <entry key="D1" value="783.6292825415482" />
-      <entry key="W1" value="813.7911989086838" />
+      <entry key="MS100" value="1.0000391670500965" />
+      <entry key="MS500" value="1.1313966136359632" />
+      <entry key="S2" value="1.6020686907008113" />
+      <entry key="S5" value="1.8164113868156786" />
+      <entry key="S10" value="1.915234505219853" />
+      <entry key="S30" value="2.5173483441339997" />
+      <entry key="S60" value="4.758625471661567" />
+      <entry key="M2" value="12.39701592596537" />
+      <entry key="M5" value="40.22398186989514" />
+      <entry key="M10" value="83.3276056940504" />
+      <entry key="M15" value="120.22701533627429" />
+      <entry key="M30" value="211.1726399419636" />
+      <entry key="H1" value="366.13834640171694" />
+      <entry key="H2" value="611.4283804090328" />
+      <entry key="H4" value="885.3050120740428" />
+      <entry key="D1" value="1298.9730238382883" />
+      <entry key="W1" value="1397.551130662732" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.438087924855466E-293" />
-      <entry key="S2" value="9.286783625344469E-74" />
-      <entry key="S5" value="6.125564691689012E-30" />
-      <entry key="S10" value="2.4749879959605423E-15" />
-      <entry key="S30" value="1.363905257429549E-5" />
-      <entry key="S60" value="0.0043515054437827895" />
-      <entry key="M2" value="0.12403818166887252" />
-      <entry key="M5" value="1.7762459653383604" />
-      <entry key="M10" value="6.069806325812179" />
-      <entry key="M15" value="10.428976002843022" />
-      <entry key="M30" value="22.896646360958094" />
-      <entry key="H1" value="42.676836496662524" />
-      <entry key="H2" value="64.56286137125774" />
-      <entry key="H4" value="82.07728287162195" />
-      <entry key="D1" value="102.18470005111216" />
-      <entry key="W1" value="106.29347632322232" />
+      <entry key="MS500" value="1.581220481119186E-69" />
+      <entry key="S2" value="6.305914932228917E-18" />
+      <entry key="S5" value="1.3179509367082708E-7" />
+      <entry key="S10" value="3.6303594014788743E-4" />
+      <entry key="S30" value="0.07147279175506119" />
+      <entry key="S60" value="0.29400230992543397" />
+      <entry key="M2" value="0.960669747001782" />
+      <entry key="M5" value="3.7535601462096952" />
+      <entry key="M10" value="7.4640311398183625" />
+      <entry key="M15" value="10.164591423035741" />
+      <entry key="M30" value="16.22844282563149" />
+      <entry key="H1" value="27.792508493966135" />
+      <entry key="H2" value="50.8238040553539" />
+      <entry key="H4" value="79.90913085831356" />
+      <entry key="D1" value="126.59785125087147" />
+      <entry key="W1" value="137.97870727690326" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.4038702300024357" />
-      <entry key="MS500" value="4.727154017476171" />
-      <entry key="S2" value="5.635993340009836" />
-      <entry key="S5" value="5.907114291031515" />
-      <entry key="S10" value="6.974155514337696" />
-      <entry key="S30" value="15.137896993065405" />
-      <entry key="S60" value="27.950209505581" />
-      <entry key="M2" value="47.30072485780692" />
-      <entry key="M5" value="81.55434490256742" />
-      <entry key="M10" value="125.08305480972697" />
-      <entry key="M15" value="163.50008892602807" />
-      <entry key="M30" value="263.68575095521595" />
-      <entry key="H1" value="414.1316472029323" />
-      <entry key="H2" value="582.4704001684428" />
-      <entry key="H4" value="721.3229780709615" />
-      <entry key="D1" value="885.8086201992787" />
-      <entry key="W1" value="920.0838780635722" />
+      <entry key="MS100" value="0.013230478638865275" />
+      <entry key="MS500" value="0.4593982169265536" />
+      <entry key="S2" value="1.2481011733926823" />
+      <entry key="S5" value="1.638975077669523" />
+      <entry key="S10" value="1.8181895719894519" />
+      <entry key="S30" value="2.5334263965921053" />
+      <entry key="S60" value="4.996696291507577" />
+      <entry key="M2" value="13.290059126916612" />
+      <entry key="M5" value="43.882085711189305" />
+      <entry key="M10" value="90.68811488356457" />
+      <entry key="M15" value="130.29253292816733" />
+      <entry key="M30" value="227.31876780761766" />
+      <entry key="H1" value="393.86626830919175" />
+      <entry key="H2" value="662.202107964572" />
+      <entry key="H4" value="965.1789597478113" />
+      <entry key="D1" value="1425.5623970851107" />
+      <entry key="W1" value="1535.5285367384076" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -124,7 +125,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "C:/LLM_workspace/smart_translator_project",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -181,7 +182,7 @@
       <option name="presentableId" value="Default" />
       <updated>1782875214365</updated>
       <workItem from="1782875215426" duration="15396000" />
-      <workItem from="1782963640016" duration="301000" />
+      <workItem from="1782963640016" duration="7403000" />
     </task>
     <servers />
   </component>

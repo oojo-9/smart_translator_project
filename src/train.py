@@ -50,6 +50,11 @@ def train_model(epochs=EPOCHS):
             # 모델 실행 순정파 처리
             logits = model(source_idx, decoder_input_idx)
             # CrossEntropyLoss 는 [배치 + 시간, 클래스수) 형태의 입력을 기대하므로 형태를 변경함
+
+            min_len = min(logits.size(1), decoder_target_idx.size(1))
+            logits = logits[:, :min_len, :]
+            decoder_target_idx = decoder_target_idx[:, :min_len]
+
             loss = criterion(logits.reshape(-1, logits.size(-1)), decoder_target_idx.reshape(-1))
             # 손실값을 기준으로 역전파를 수행해서 기울기를 계산
             loss.backward()
