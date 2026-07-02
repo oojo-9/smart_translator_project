@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2764fdac-5595-4e39-8849-b0ce3443bf96" name="변경" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/smart_translator_project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/streamlit_app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/translation_pairs.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/train.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="20" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.5001398281729847" />
+      <entry key="MS500" value="4.765129425581612" />
+      <entry key="S2" value="5.647366284992636" />
+      <entry key="S5" value="5.911882220316756" />
+      <entry key="S10" value="6.976932609321179" />
+      <entry key="S30" value="15.139830133575707" />
+      <entry key="S60" value="27.947859517742014" />
+      <entry key="M2" value="47.181608392613896" />
+      <entry key="M5" value="79.80486298846694" />
+      <entry key="M10" value="119.06403966641993" />
+      <entry key="M15" value="153.1302653876482" />
+      <entry key="M30" value="240.85175420656728" />
+      <entry key="H1" value="371.51032667592534" />
+      <entry key="H2" value="517.9485250800454" />
+      <entry key="H4" value="639.2715649453841" />
+      <entry key="D1" value="783.6292825415482" />
+      <entry key="W1" value="813.7911989086838" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="7.438087924855466E-293" />
+      <entry key="S2" value="9.286783625344469E-74" />
+      <entry key="S5" value="6.125564691689012E-30" />
+      <entry key="S10" value="2.4749879959605423E-15" />
+      <entry key="S30" value="1.363905257429549E-5" />
+      <entry key="S60" value="0.0043515054437827895" />
+      <entry key="M2" value="0.12403818166887252" />
+      <entry key="M5" value="1.7762459653383604" />
+      <entry key="M10" value="6.069806325812179" />
+      <entry key="M15" value="10.428976002843022" />
+      <entry key="M30" value="22.896646360958094" />
+      <entry key="H1" value="42.676836496662524" />
+      <entry key="H2" value="64.56286137125774" />
+      <entry key="H4" value="82.07728287162195" />
+      <entry key="D1" value="102.18470005111216" />
+      <entry key="W1" value="106.29347632322232" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.4038702300024357" />
+      <entry key="MS500" value="4.727154017476171" />
+      <entry key="S2" value="5.635993340009836" />
+      <entry key="S5" value="5.907114291031515" />
+      <entry key="S10" value="6.974155514337696" />
+      <entry key="S30" value="15.137896993065405" />
+      <entry key="S60" value="27.950209505581" />
+      <entry key="M2" value="47.30072485780692" />
+      <entry key="M5" value="81.55434490256742" />
+      <entry key="M10" value="125.08305480972697" />
+      <entry key="M15" value="163.50008892602807" />
+      <entry key="M30" value="263.68575095521595" />
+      <entry key="H1" value="414.1316472029323" />
+      <entry key="H2" value="582.4704001684428" />
+      <entry key="H4" value="721.3229780709615" />
+      <entry key="D1" value="885.8086201992787" />
+      <entry key="W1" value="920.0838780635722" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FssfZ93d74wOO7il19h7DKvrTf" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.train.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/LLM_workspace/smart_translator_project",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="train" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="smart_translator_project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/train.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.train" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="디폴트 작업">
+      <changelist id="2764fdac-5595-4e39-8849-b0ce3443bf96" name="변경" comment="" />
+      <created>1782875214365</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782875214365</updated>
+      <workItem from="1782875215426" duration="15396000" />
+      <workItem from="1782963640016" duration="301000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/smart_translator_project$train.coverage" NAME="train 커버리지 결과" MODIFIED="1782886961453" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+  </component>
+</project>
